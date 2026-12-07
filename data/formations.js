@@ -53,6 +53,7 @@ const PRICE_FROM = {
   "formation-decouverte-de-lia": 760,
   "formation-agents-ia-automatisation": 1520,
   "formation-piloter-donnees-ia": 1520,
+  "formation-ia-act-litteratie-ia": 760,
   "formation-reseaux-sociaux": 1520,
   "formation-linkedin": 1520,
   "formation-capcut": 760,
@@ -125,7 +126,7 @@ export const SILOS = [
 ];
 
 // =============================================================================
-// LES 22 FORMATIONS
+// LES 23 FORMATIONS
 // =============================================================================
 export const FORMATIONS = [
   // ---------------------------------------------------------------- IA & Prod.
@@ -345,6 +346,53 @@ export const FORMATIONS = [
       { q: "La formation est-elle finançable ?", a: "Oui, via votre OPCO ou le plan de développement des compétences. ABCM Performances est un organisme de formation certifié Qualiopi." },
     ],
     related: ["formation-savoir-utiliser-chat-gpt-pour-ameliorer-sa-productivite", "formation-marketing-digital-webmarketing-strasbourg", "formation-agents-ia-automatisation"],
+  },
+  {
+    slug: "formation-ia-act-litteratie-ia",
+    url: "/formation-ia-act-litteratie-ia/",
+    silo: "ia", hue: "yellow", icon: "shield-check",
+    name: "AI Act : former ses équipes à l'IA (littératie IA)",
+    cardDesc: "Répondez à l'obligation de former vos équipes à l'IA (AI Act).",
+    title: "Formation AI Act et littératie IA à Strasbourg",
+    metaDescription: "Formation AI Act (littératie IA) à Strasbourg et en visio : répondez à l'obligation de former vos équipes à l'IA (usages, risques, bonnes pratiques). Qualiopi, OPCO.",
+    lead: "Avec l'AI Act (règlement européen sur l'IA), les organisations qui utilisent des systèmes d'intelligence artificielle doivent veiller à la montée en compétences de leurs équipes sur l'IA : c'est la littératie IA. Cette formation donne à vos collaborateurs une culture commune de l'IA (ce qu'elle permet, ses risques et les bonnes pratiques) pour l'utiliser de façon responsable et amorcer votre démarche de conformité.",
+    objectifs: [
+      "Comprendre l'AI Act et l'obligation de littératie IA (maîtrise de l'IA)",
+      "Acquérir une culture commune de l'IA : notions clés, usages et limites",
+      "Identifier les risques (confidentialité, données personnelles, biais, fiabilité)",
+      "Adopter des bonnes pratiques d'usage responsable de l'IA au travail",
+      "Savoir formaliser une démarche interne (charte, règles d'usage)",
+    ],
+    programme: [
+      { module: "Comprendre le cadre : l'AI Act et la littératie IA", points: [
+        "Ce qu'est l'AI Act et qui est concerné",
+        "L'obligation de littératie IA (maîtrise de l'IA) : principes et portée",
+        "Situer ses obligations et les points à faire valider juridiquement" ] },
+      { module: "Une culture commune de l'IA", points: [
+        "Notions clés : IA, IA générative, modèles de langage",
+        "Ce que l'IA sait faire, et ce qu'elle ne sait pas faire",
+        "Panorama des usages concrets par métier" ] },
+      { module: "Risques et usage responsable", points: [
+        "Confidentialité et données personnelles (lien avec le RGPD)",
+        "Biais, erreurs et hallucinations : garder l'esprit critique",
+        "Bonnes pratiques et vigilance au quotidien" ] },
+      { module: "Formaliser sa démarche", points: [
+        "Règles d'usage et charte IA interne",
+        "Sensibiliser et faire monter l'équipe en compétences dans la durée",
+        "Bâtir un plan d'action de littératie IA" ] },
+    ],
+    public: "Dirigeants, RH, managers et toute équipe utilisant ou amenée à utiliser des outils d'IA dans l'entreprise.",
+    prerequis: STD_PREREQUIS,
+    duree: "1 jour (7 h)",
+    faq: [
+      { q: "L'AI Act oblige-t-il vraiment à former ses équipes à l'IA ?", a: "L'AI Act introduit une obligation dite de littératie IA : les organisations qui utilisent des systèmes d'IA doivent veiller à ce que leurs équipes disposent d'un niveau suffisant de compréhension de l'IA. La formation est le moyen le plus courant d'y répondre. Les modalités ayant évolué récemment, nous vous recommandons de faire valider votre situation par un conseil juridique." },
+      { q: "Qui est concerné ?", a: "Les entreprises et organisations qui déploient ou utilisent des systèmes d'IA, quelle que soit leur taille. Le périmètre exact de vos obligations dépend de vos usages ; la formation vous aide à les situer." },
+      { q: "Faut-il un bagage technique ?", a: "Non. La formation est pensée pour toute une équipe, sans prérequis technique, avec des exemples concrets par métier." },
+      { q: "La formation garantit-elle ma conformité à l'AI Act ?", a: "Elle répond au volet montée en compétences (littératie IA) et vous aide à structurer votre démarche. La conformité globale à l'AI Act dépend d'autres éléments ; un accompagnement juridique reste recommandé pour la sécuriser." },
+      { q: "Peut-on l'organiser pour toute l'équipe en intra ?", a: "Oui, c'est le format idéal : en intra-entreprise à Strasbourg ou en visio, jusqu'à 8 participants." },
+      { q: "La formation est-elle finançable ?", a: "Oui, via votre OPCO ou le plan de développement des compétences. ABCM Performances est un organisme de formation certifié Qualiopi." },
+    ],
+    related: ["formation-decouverte-de-lia", "formation-savoir-utiliser-chat-gpt-pour-ameliorer-sa-productivite", "formation-agents-ia-automatisation"],
   },
 
   // ------------------------------------------------ Réseaux sociaux & Contenus
@@ -1153,6 +1201,7 @@ const SEO_TITLES = {
   "formation-decouverte-de-lia": "Formation découverte de l'IA à Strasbourg",
   "formation-agents-ia-automatisation": "Formation agents IA & automatisation à Strasbourg",
   "formation-piloter-donnees-ia": "Formation data & tableaux de bord IA à Strasbourg",
+  "formation-ia-act-litteratie-ia": "Formation AI Act & littératie IA à Strasbourg",
   "formation-reseaux-sociaux": "Formation réseaux sociaux à Strasbourg & visio",
   "formation-linkedin": "Formation LinkedIn à Strasbourg & en visio",
   "formation-capcut": "Formation CapCut à Strasbourg & en visio",
