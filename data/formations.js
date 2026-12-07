@@ -1,6 +1,6 @@
 // =============================================================================
 // ABCM PERFORMANCES · CATALOGUE FORMATIONS
-// Source unique de vérité pour le hub /formations-strasbourg/ et les 17 fiches.
+// Source unique de vérité pour le hub /formations-strasbourg/ et les fiches.
 // Contenu des formations existantes restructuré depuis abcmperformances.com
 // (WordPress/Flatsome). Les 3 nouvelles fiches (no-code, gamma, personal-branding)
 // sont rédigées sur la même trame.
@@ -58,6 +58,7 @@ const PRICE_FROM = {
   "formation-adobe-express": 760,
   "formation-marketing-digital-webmarketing-strasbourg": 1520,
   "formation-referencement-strasbourg": 1520,
+  "formation-geo-referencement-ia": 1520,
   "formation-sea": 760,
   "formation-publicite-google-ads": 1520,
   "formation-inbound-marketing": 1520,
@@ -121,7 +122,7 @@ export const SILOS = [
 ];
 
 // =============================================================================
-// LES 17 FORMATIONS
+// LES 18 FORMATIONS
 // =============================================================================
 export const FORMATIONS = [
   // ---------------------------------------------------------------- IA & Prod.
@@ -565,7 +566,54 @@ export const FORMATIONS = [
       { q: "Travaille-t-on sur mon propre site ?", a: "Oui, l'optimisation se fait directement sur vos contenus. Une journée supplémentaire peut être ajoutée pour couvrir tout votre site." },
       { q: "Financement OPCO ?", a: "Oui, ou via le plan de développement des compétences. Organisme Qualiopi." },
     ],
-    related: ["formation-sea", "formation-marketing-digital-webmarketing-strasbourg", "formation-wordpress"],
+    related: ["formation-sea", "formation-marketing-digital-webmarketing-strasbourg", "formation-geo-referencement-ia"],
+  },
+  {
+    slug: "formation-geo-referencement-ia",
+    url: "/formation-geo-referencement-ia/",
+    silo: "marketing", hue: "orange", icon: "sparkles",
+    name: "GEO : être visible sur les IA (ChatGPT, Gemini)",
+    cardDesc: "Faites citer votre marque par ChatGPT, Google AI, Gemini et Perplexity.",
+    title: "Formation GEO et référencement IA à Strasbourg",
+    metaDescription: "Formation GEO (Generative Engine Optimization) à Strasbourg et en visio : rendez votre marque visible et citée par ChatGPT, Google AI, Gemini et Perplexity. Qualiopi, OPCO.",
+    lead: "Le GEO (Generative Engine Optimization) est l'art d'optimiser vos contenus pour être cité et recommandé dans les réponses des IA génératives comme ChatGPT, Google AI Overviews, Gemini ou Perplexity. À l'heure où la recherche se fait de plus en plus par l'IA, cette formation vous apprend à bâtir une visibilité durable dans les moteurs de réponse, en complément de votre référencement naturel.",
+    objectifs: [
+      "Comprendre le GEO et ce qui le distingue du référencement naturel (SEO)",
+      "Identifier comment les IA génératives (ChatGPT, Gemini, Perplexity) choisissent et citent leurs sources",
+      "Structurer des contenus clairs, factuels et « citables » par les moteurs de réponse",
+      "Mettre en place les données structurées (schema.org) qui renforcent la visibilité dans l'IA",
+      "Mesurer et suivre sa présence dans les réponses génératives",
+    ],
+    programme: [
+      { module: "Comprendre la recherche générative", points: [
+        "Du moteur de recherche au moteur de réponse : ce qui change avec l'IA",
+        "Comment ChatGPT, Google AI Overviews, Gemini et Perplexity construisent leurs réponses",
+        "GEO, SEO et AEO : situer les disciplines et leurs points communs" ] },
+      { module: "Rendre ses contenus citables par l'IA", points: [
+        "Rédiger des réponses claires, factuelles et autoportantes",
+        "Structurer l'information (titres, listes, FAQ, définitions)",
+        "Renforcer l'autorité et la confiance (E-E-A-T, sources, expertise, avis)" ] },
+      { module: "Données structurées et socle technique", points: [
+        "Les données structurées schema.org utiles au GEO (FAQ, Article, Organisation)",
+        "Accessibilité et performance comme leviers de visibilité dans l'IA",
+        "Les signaux lus par les IA (robots, sitemap, fichier llms.txt)" ] },
+      { module: "Mesurer, suivre et améliorer", points: [
+        "Tester sa visibilité dans ChatGPT, Gemini et Perplexity",
+        "Suivre les citations et les mentions de sa marque",
+        "Bâtir un plan d'action GEO et l'inscrire dans la durée" ] },
+    ],
+    public: "Responsables marketing et communication, référenceurs SEO, rédacteurs web, e-commerçants et chefs d'entreprise souhaitant rester visibles à l'ère de la recherche par IA.",
+    prerequis: STD_PREREQUIS + " Des bases en référencement (SEO) sont un plus, sans être indispensables.",
+    duree: "2 jours (14 h)",
+    faq: [
+      { q: "Qu'est-ce que le GEO (Generative Engine Optimization) ?", a: "Le GEO est l'optimisation de vos contenus pour être cité, mentionné ou recommandé dans les réponses des IA génératives comme ChatGPT, Google AI Overviews, Gemini ou Perplexity. Là où le SEO vise à être bien classé dans la liste de liens de Google, le GEO vise à devenir la source que l'IA cite dans sa réponse." },
+      { q: "Quelle est la différence entre le GEO et le SEO ?", a: "Le SEO optimise le positionnement dans les résultats classiques des moteurs de recherche (une liste de liens). Le GEO optimise la présence dans les réponses rédigées par l'IA. Les deux sont complémentaires : un bon SEO reste une base solide, le GEO ajoute la visibilité dans les moteurs de réponse." },
+      { q: "Faut-il déjà connaître le SEO pour suivre cette formation ?", a: "Non. La formation reprend les bases nécessaires. Des connaissances en SEO sont un plus, car le GEO s'appuie sur plusieurs principes communs, mais elles ne sont pas un prérequis." },
+      { q: "Comment être cité par ChatGPT ou Perplexity ?", a: "En publiant des contenus clairs, factuels et bien structurés, en renforçant l'autorité de votre site (expertise, sources, avis) et en ajoutant des données structurées. La formation vous donne une méthode concrète et des ateliers sur vos propres contenus." },
+      { q: "Travaille-t-on sur mes propres contenus ?", a: "Oui. Les ateliers s'appuient sur votre site et vos contenus, pour repartir avec un plan d'action GEO applicable immédiatement." },
+      { q: "La formation est-elle finançable ?", a: "Oui, via votre OPCO ou le plan de développement des compétences. ABCM Performances est un organisme de formation certifié Qualiopi." },
+    ],
+    related: ["formation-referencement-strasbourg", "formation-savoir-utiliser-chat-gpt-pour-ameliorer-sa-productivite", "formation-marketing-digital-webmarketing-strasbourg"],
   },
   {
     slug: "formation-sea",
@@ -966,6 +1014,7 @@ const SEO_TITLES = {
   "formation-adobe-express": "Formation Adobe Express à Strasbourg & visio",
   "formation-marketing-digital-webmarketing-strasbourg": "Formation marketing digital à Strasbourg",
   "formation-referencement-strasbourg": "Formation SEO à Strasbourg & en visio",
+  "formation-geo-referencement-ia": "Formation GEO à Strasbourg & en visio",
   "formation-sea": "Formation SEA à Strasbourg & en visio",
   "formation-publicite-google-ads": "Formation Google Ads à Strasbourg & visio",
   "formation-inbound-marketing": "Formation inbound & social selling à Strasbourg",
