@@ -51,6 +51,7 @@ const PRICE_FROM = {
   "formation-savoir-utiliser-chat-gpt-pour-ameliorer-sa-productivite": 760,
   "formation-booster-ses-ecrits-professionnels-avec-lia": 760,
   "formation-decouverte-de-lia": 760,
+  "formation-agents-ia-automatisation": 1520,
   "formation-reseaux-sociaux": 1520,
   "formation-linkedin": 1520,
   "formation-capcut": 760,
@@ -123,7 +124,7 @@ export const SILOS = [
 ];
 
 // =============================================================================
-// LES 20 FORMATIONS
+// LES 21 FORMATIONS
 // =============================================================================
 export const FORMATIONS = [
   // ---------------------------------------------------------------- IA & Prod.
@@ -249,6 +250,53 @@ export const FORMATIONS = [
       { q: "Quel financement ?", a: "OPCO ou plan de développement des compétences. Organisme Qualiopi." },
     ],
     related: ["formation-savoir-utiliser-chat-gpt-pour-ameliorer-sa-productivite", "formation-booster-ses-ecrits-professionnels-avec-lia", "formation-gamma"],
+  },
+  {
+    slug: "formation-agents-ia-automatisation",
+    url: "/formation-agents-ia-automatisation/",
+    silo: "ia", hue: "orange", icon: "sparkles",
+    name: "Agents IA et automatisation (Make, Zapier, n8n)",
+    cardDesc: "Créez des agents IA et automatisez vos tâches, sans développer.",
+    title: "Formation agents IA et automatisation à Strasbourg",
+    metaDescription: "Formation agents IA et automatisation (Make, Zapier, n8n) à Strasbourg et en visio : créez des agents, orchestrez vos workflows et connectez vos outils. Qualiopi, OPCO.",
+    lead: "Un agent IA est un assistant capable d'enchaîner des actions et de se connecter à vos outils pour réaliser des tâches de bout en bout, sans intervention manuelle. Cette formation vous apprend à concevoir des agents IA et à automatiser vos processus avec des plateformes no-code comme Make, Zapier et n8n, pour gagner un temps considérable au quotidien.",
+    objectifs: [
+      "Comprendre ce qu'est un agent IA et ce qui le distingue d'un simple assistant conversationnel",
+      "Identifier les tâches et processus à automatiser dans son activité",
+      "Construire des automatisations no-code avec Make, Zapier et n8n",
+      "Connecter un agent IA à ses outils métier (e-mail, CRM, tableurs, documents)",
+      "Fiabiliser, tester et sécuriser ses automatisations",
+    ],
+    programme: [
+      { module: "Comprendre les agents IA", points: [
+        "De l'assistant au moteur d'actions : ce qu'est un agent IA",
+        "Cas d'usage concrets (support, marketing, back-office, veille)",
+        "Panorama des outils : Make, Zapier, n8n et les modèles d'IA" ] },
+      { module: "Automatiser ses premières tâches (no-code)", points: [
+        "Déclencheurs, actions et scénarios : la logique d'une automatisation",
+        "Construire un premier scénario pas à pas",
+        "Connecter ses applications (e-mail, tableurs, formulaires, CRM)" ] },
+      { module: "Concevoir un agent IA connecté", points: [
+        "Intégrer un modèle d'IA dans un workflow",
+        "Orchestrer plusieurs étapes et outils : du prompt à l'action",
+        "Introduction aux connexions avancées (API, protocole MCP)" ] },
+      { module: "Fiabiliser et passer à l'échelle", points: [
+        "Tester, surveiller et corriger ses scénarios",
+        "Bonnes pratiques : coûts, confidentialité et sécurité des données",
+        "Bâtir une feuille de route d'automatisation" ] },
+    ],
+    public: "Indépendants, équipes marketing, communication, RH et opérations, et dirigeants de PME souhaitant automatiser sans compétence en développement.",
+    prerequis: STD_PREREQUIS + " Des bases sur l'IA générative (type ChatGPT) sont un plus, sans être indispensables.",
+    duree: "2 jours (14 h)",
+    faq: [
+      { q: "Qu'est-ce qu'un agent IA ?", a: "Un agent IA est un programme qui utilise l'intelligence artificielle pour enchaîner plusieurs actions et se connecter à vos outils, afin d'accomplir une tâche de bout en bout avec peu ou pas d'intervention humaine. Contrairement à un simple chatbot qui se contente de répondre, un agent agit : envoyer un e-mail, mettre à jour un tableau, trier des demandes." },
+      { q: "Quelle est la différence entre Make, Zapier et n8n ?", a: "Ce sont trois plateformes d'automatisation no-code. Zapier est le plus simple pour démarrer, Make propose des scénarios visuels plus poussés, et n8n est plus technique et peut être auto-hébergé. La formation vous aide à choisir selon vos besoins et les met en pratique." },
+      { q: "Faut-il savoir coder ?", a: "Non. La formation repose sur des outils no-code : vous construisez des agents et des automatisations de façon visuelle, sans écrire de code." },
+      { q: "Est-ce la même chose que la formation ChatGPT ?", a: "Non. La formation ChatGPT porte sur l'usage de l'IA générative au quotidien (rédiger, résumer, créer). Celle-ci va plus loin : connecter l'IA à vos outils pour automatiser des processus complets. Les deux sont complémentaires." },
+      { q: "Travaille-t-on sur mes propres cas ?", a: "Oui. Vous repartez avec une ou plusieurs automatisations construites sur vos propres processus, ainsi qu'une feuille de route applicable." },
+      { q: "La formation est-elle finançable ?", a: "Oui, via votre OPCO ou le plan de développement des compétences. ABCM Performances est un organisme de formation certifié Qualiopi." },
+    ],
+    related: ["formation-savoir-utiliser-chat-gpt-pour-ameliorer-sa-productivite", "formation-decouverte-de-lia", "formation-no-code"],
   },
 
   // ------------------------------------------------ Réseaux sociaux & Contenus
@@ -1055,6 +1103,7 @@ const SEO_TITLES = {
   "formation-savoir-utiliser-chat-gpt-pour-ameliorer-sa-productivite": "Formation ChatGPT à Strasbourg & en visio",
   "formation-booster-ses-ecrits-professionnels-avec-lia": "Formation rédaction avec l'IA à Strasbourg",
   "formation-decouverte-de-lia": "Formation découverte de l'IA à Strasbourg",
+  "formation-agents-ia-automatisation": "Formation agents IA & automatisation à Strasbourg",
   "formation-reseaux-sociaux": "Formation réseaux sociaux à Strasbourg & visio",
   "formation-linkedin": "Formation LinkedIn à Strasbourg & en visio",
   "formation-capcut": "Formation CapCut à Strasbourg & en visio",
