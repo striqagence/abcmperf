@@ -7,7 +7,7 @@ export async function generateMetadata() {
   return withPageOverride("/formations-strasbourg/", {
     title: "Formations digitales & IA à Strasbourg",
     description:
-      "18 formations professionnelles à Strasbourg et en visio : IA, réseaux sociaux, marketing digital, web et marque employeur. Qualiopi, financement OPCO.",
+      "19 formations professionnelles à Strasbourg et en visio : IA, réseaux sociaux, marketing digital, web et marque employeur. Qualiopi, financement OPCO.",
     keywords: ["formation Strasbourg", "formation marketing digital Strasbourg", "formation IA", "formation réseaux sociaux", "Qualiopi", "OPCO"],
     alternates: { canonical: "/formations-strasbourg/" },
     openGraph: {
@@ -16,7 +16,7 @@ export async function generateMetadata() {
       siteName: "ABCM Performances",
       title: "Formations à Strasbourg | ABCM Performances",
       description:
-        "18 formations professionnelles à Strasbourg et en distanciel. Organisme certifié Qualiopi, financement OPCO.",
+        "19 formations professionnelles à Strasbourg et en distanciel. Organisme certifié Qualiopi, financement OPCO.",
       url: "/formations-strasbourg/",
     },
   });
