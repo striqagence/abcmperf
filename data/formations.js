@@ -64,6 +64,7 @@ const PRICE_FROM = {
   "formation-inbound-marketing": 1520,
   "formation-wordpress": 4950,
   "formation-no-code": 1520,
+  "formation-accessibilite-numerique-rgaa": 1520,
   "formation-gamma": 760,
   "formation-marketing-rh-marque-employeur": 1520,
   "formation-personal-branding": 1520,
@@ -122,7 +123,7 @@ export const SILOS = [
 ];
 
 // =============================================================================
-// LES 18 FORMATIONS
+// LES 20 FORMATIONS
 // =============================================================================
 export const FORMATIONS = [
   // ---------------------------------------------------------------- IA & Prod.
@@ -840,6 +841,53 @@ export const FORMATIONS = [
     related: ["formation-wordpress", "formation-gamma", "formation-marketing-digital-webmarketing-strasbourg"],
   },
   {
+    slug: "formation-accessibilite-numerique-rgaa",
+    url: "/formation-accessibilite-numerique-rgaa/",
+    silo: "web", hue: "green", icon: "shield-check",
+    name: "Accessibilité numérique (RGAA) : se mettre en conformité",
+    cardDesc: "Rendez votre site conforme au RGAA et accessible à tous les publics.",
+    title: "Formation accessibilité numérique (RGAA) à Strasbourg",
+    metaDescription: "Formation accessibilité numérique (RGAA) à Strasbourg et en visio : mettez votre site en conformité avec l'obligation légale et améliorez votre SEO. Qualiopi, OPCO.",
+    lead: "L'accessibilité numérique consiste à rendre les sites et services en ligne utilisables par toutes les personnes, y compris en situation de handicap. Depuis le 28 juin 2025, c'est une obligation légale pour de nombreuses entreprises du secteur privé. Cette formation vous apprend à auditer votre site, à le mettre en conformité avec le RGAA et à faire de l'accessibilité un véritable atout de qualité et de référencement.",
+    objectifs: [
+      "Comprendre le cadre légal de l'accessibilité numérique (RGAA, directive européenne, échéances)",
+      "Connaître les grands principes d'accessibilité (RGAA et WCAG) et leurs 4 piliers",
+      "Auditer les principales non-conformités d'un site web",
+      "Corriger les problèmes courants (contrastes, images, navigation clavier, formulaires)",
+      "Faire de l'accessibilité un levier de qualité, de SEO et de visibilité dans l'IA",
+    ],
+    programme: [
+      { module: "Comprendre l'accessibilité et son cadre légal", points: [
+        "Qu'est-ce que l'accessibilité numérique, et pour qui",
+        "Le cadre légal : RGAA, directive européenne 2019/882, obligations depuis le 28 juin 2025",
+        "Entreprises concernées, sanctions et déclaration d'accessibilité" ] },
+      { module: "Les principes du RGAA et des WCAG", points: [
+        "Les 4 principes : perceptible, utilisable, compréhensible, robuste",
+        "Niveaux de conformité (A, AA) et critères essentiels",
+        "Panorama des outils d'audit et d'assistance" ] },
+      { module: "Auditer et corriger son site", points: [
+        "Repérer les non-conformités fréquentes (contrastes, alternatives d'images, titres, structure)",
+        "Navigation au clavier, formulaires et composants accessibles",
+        "Atelier : audit et corrections sur vos propres pages" ] },
+      { module: "Accessibilité, qualité et visibilité", points: [
+        "Accessibilité et SEO / GEO : un socle commun de bonnes pratiques",
+        "Inscrire la démarche dans la durée (schéma pluriannuel, suivi)",
+        "Bâtir un plan d'action de mise en conformité" ] },
+    ],
+    public: "Webmasters, intégrateurs, chefs de projet web, responsables communication et e-commerçants devant mettre leur site en conformité.",
+    prerequis: STD_PREREQUIS + " Gérer ou intervenir sur un site web, idéalement avec un accès à celui-ci.",
+    duree: "2 jours (14 h)",
+    faq: [
+      { q: "Qu'est-ce que le RGAA ?", a: "Le RGAA (Référentiel général d'amélioration de l'accessibilité) est le référentiel français qui décline les normes internationales d'accessibilité (WCAG) en critères vérifiables. Il sert à rendre un site utilisable par toutes les personnes, y compris en situation de handicap." },
+      { q: "L'accessibilité est-elle obligatoire pour mon entreprise ?", a: "Depuis le 28 juin 2025, l'accessibilité numérique s'impose à de nombreuses entreprises du privé (e-commerce, banque, transport, médias), en application de la directive européenne 2019/882. Le périmètre dépend de votre activité et de votre taille ; la formation vous aide à situer vos obligations. Pour une analyse juridique précise, un conseil spécialisé reste recommandé." },
+      { q: "Faut-il savoir coder pour suivre la formation ?", a: "Non pour comprendre et piloter la démarche. Certaines corrections techniques supposent un accès au site ; la formation distingue ce que vous pouvez faire vous-même de ce qui relève d'un intégrateur." },
+      { q: "Quel est le lien entre accessibilité et SEO ?", a: "De nombreuses bonnes pratiques d'accessibilité (structure des titres, alternatives d'images, contenus clairs, performance) améliorent aussi le référencement naturel et la visibilité dans les moteurs de réponse IA. L'accessibilité est donc un investissement à double bénéfice." },
+      { q: "Travaille-t-on sur mon propre site ?", a: "Oui. L'audit et les corrections se font sur vos pages, pour repartir avec un plan d'action concret et applicable." },
+      { q: "La formation est-elle finançable ?", a: "Oui, via votre OPCO ou le plan de développement des compétences. ABCM Performances est un organisme de formation certifié Qualiopi." },
+    ],
+    related: ["formation-wordpress", "formation-referencement-strasbourg", "formation-no-code"],
+  },
+  {
     slug: "formation-gamma",
     url: "/formation-gamma/",
     silo: "web", hue: "orange", icon: "sparkles",
@@ -1020,6 +1068,7 @@ const SEO_TITLES = {
   "formation-inbound-marketing": "Formation inbound & social selling à Strasbourg",
   "formation-wordpress": "Formation WordPress à Strasbourg & en visio",
   "formation-no-code": "Formation No Code à Strasbourg & en visio",
+  "formation-accessibilite-numerique-rgaa": "Formation accessibilité RGAA à Strasbourg",
   "formation-gamma": "Formation Gamma à Strasbourg & en visio",
   "formation-marketing-rh-marque-employeur": "Formation marque employeur à Strasbourg",
   "formation-personal-branding": "Formation personal branding à Strasbourg & visio",

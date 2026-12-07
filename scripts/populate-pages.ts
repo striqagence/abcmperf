@@ -54,7 +54,7 @@ const staticPages: any[] = [
   { path: '/articles/', title: 'Blog', pageType: 'classique' },
   { path: '/formations-strasbourg/', title: 'Formations', pageType: 'classique',
     seoTitle: 'Formations digitales & IA à Strasbourg',
-    metaDescription: '19 formations professionnelles à Strasbourg et en visio : IA, réseaux sociaux, marketing digital, web et marque employeur. Qualiopi, financement OPCO.' },
+    metaDescription: '20 formations professionnelles à Strasbourg et en visio : IA, réseaux sociaux, marketing digital, web et marque employeur. Qualiopi, financement OPCO.' },
   { path: '/mentions-legales/', title: 'Mentions légales', pageType: 'systeme',
     seoTitle: 'Mentions légales & RGPD',
     metaDescription: 'Mentions légales du site ABCM Performances : éditeur, propriété intellectuelle, cookies, protection des données personnelles (RGPD).' },
