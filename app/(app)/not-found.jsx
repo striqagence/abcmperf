@@ -16,7 +16,7 @@ const DESTINATIONS = [
     icon: "graduation-cap",
     hue: "var(--logo-green)",
     title: "Nos formations",
-    desc: "21 formations certifiées Qualiopi, à Strasbourg & en visio.",
+    desc: "22 formations certifiées Qualiopi, à Strasbourg & en visio.",
   },
   {
     href: "/portfolio/",

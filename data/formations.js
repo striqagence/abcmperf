@@ -52,6 +52,7 @@ const PRICE_FROM = {
   "formation-booster-ses-ecrits-professionnels-avec-lia": 760,
   "formation-decouverte-de-lia": 760,
   "formation-agents-ia-automatisation": 1520,
+  "formation-piloter-donnees-ia": 1520,
   "formation-reseaux-sociaux": 1520,
   "formation-linkedin": 1520,
   "formation-capcut": 760,
@@ -124,7 +125,7 @@ export const SILOS = [
 ];
 
 // =============================================================================
-// LES 21 FORMATIONS
+// LES 22 FORMATIONS
 // =============================================================================
 export const FORMATIONS = [
   // ---------------------------------------------------------------- IA & Prod.
@@ -297,6 +298,53 @@ export const FORMATIONS = [
       { q: "La formation est-elle finançable ?", a: "Oui, via votre OPCO ou le plan de développement des compétences. ABCM Performances est un organisme de formation certifié Qualiopi." },
     ],
     related: ["formation-savoir-utiliser-chat-gpt-pour-ameliorer-sa-productivite", "formation-decouverte-de-lia", "formation-no-code"],
+  },
+  {
+    slug: "formation-piloter-donnees-ia",
+    url: "/formation-piloter-donnees-ia/",
+    silo: "ia", hue: "blue", icon: "line-chart",
+    name: "Piloter ses données avec l'IA (tableaux de bord)",
+    cardDesc: "Analysez vos données et créez des tableaux de bord clairs grâce à l'IA.",
+    title: "Formation données et tableaux de bord avec l'IA à Strasbourg",
+    metaDescription: "Formation piloter ses données avec l'IA à Strasbourg et en visio : nettoyer, analyser et créer des tableaux de bord clairs assistés par l'IA pour décider. Qualiopi, OPCO.",
+    lead: "Les données ne valent que si l'on sait les lire et en tirer des décisions. Cette formation vous apprend à collecter, nettoyer et analyser vos données, puis à construire des tableaux de bord clairs à l'aide de l'IA, pour piloter votre activité avec des indicateurs fiables plutôt qu'à l'intuition.",
+    objectifs: [
+      "Comprendre les bases de la donnée : sources, qualité et indicateurs clés",
+      "Nettoyer et préparer ses données pour les rendre exploitables",
+      "Utiliser l'IA pour analyser, résumer et faire parler ses données",
+      "Construire un tableau de bord clair et actionnable",
+      "Prendre des décisions à partir de ses indicateurs",
+    ],
+    programme: [
+      { module: "Comprendre et cadrer ses données", points: [
+        "Sources de données courantes (ventes, web, marketing, CRM)",
+        "Définir ses indicateurs clés (KPI) et ses objectifs",
+        "Qualité des données : limites, biais et bonnes pratiques" ] },
+      { module: "Préparer et nettoyer ses données", points: [
+        "Structurer un tableau de données exploitable",
+        "Nettoyer et fiabiliser (doublons, formats, valeurs manquantes)",
+        "Préparer ses données pour l'analyse par l'IA" ] },
+      { module: "Analyser avec l'IA", points: [
+        "Interroger ses données en langage naturel",
+        "Faire résumer, comparer et expliquer des tendances par l'IA",
+        "Vérifier et croiser les résultats, sans suivre l'IA aveuglément" ] },
+      { module: "Construire et lire son tableau de bord", points: [
+        "Choisir les bonnes visualisations selon le message",
+        "Monter un tableau de bord assisté par l'IA",
+        "Lire ses indicateurs et bâtir un plan d'action" ] },
+    ],
+    public: "Responsables marketing, communication et commerciaux, chefs de projet et dirigeants qui veulent piloter leur activité avec leurs données, sans être data analyst.",
+    prerequis: STD_PREREQUIS + " Être à l'aise avec un tableur (type Excel ou Google Sheets).",
+    duree: "2 jours (14 h)",
+    faq: [
+      { q: "Faut-il savoir coder ou être data analyst ?", a: "Non. La formation s'adresse à des profils métier. Vous utilisez un tableur et l'IA en langage naturel, sans programmation ni statistiques avancées." },
+      { q: "Quels outils sont utilisés ?", a: "Un tableur (Excel ou Google Sheets), des outils d'IA générative pour analyser et résumer vos données, et des solutions simples de tableau de bord. La formation privilégie des outils accessibles." },
+      { q: "Peut-on travailler sur mes propres données ?", a: "Oui. Les ateliers s'appuient sur vos propres jeux de données, pour repartir avec un tableau de bord réellement utile." },
+      { q: "L'IA peut-elle se tromper sur mes données ?", a: "Oui, l'IA peut produire des résultats inexacts. La formation insiste sur la vérification, le croisement des sources et l'esprit critique, pour décider en confiance." },
+      { q: "Quelle différence avec la formation ChatGPT ?", a: "La formation ChatGPT couvre l'usage général de l'IA générative. Celle-ci est centrée sur la donnée : nettoyer, analyser et visualiser pour piloter. Les deux se complètent bien." },
+      { q: "La formation est-elle finançable ?", a: "Oui, via votre OPCO ou le plan de développement des compétences. ABCM Performances est un organisme de formation certifié Qualiopi." },
+    ],
+    related: ["formation-savoir-utiliser-chat-gpt-pour-ameliorer-sa-productivite", "formation-marketing-digital-webmarketing-strasbourg", "formation-agents-ia-automatisation"],
   },
 
   // ------------------------------------------------ Réseaux sociaux & Contenus
@@ -1104,6 +1152,7 @@ const SEO_TITLES = {
   "formation-booster-ses-ecrits-professionnels-avec-lia": "Formation rédaction avec l'IA à Strasbourg",
   "formation-decouverte-de-lia": "Formation découverte de l'IA à Strasbourg",
   "formation-agents-ia-automatisation": "Formation agents IA & automatisation à Strasbourg",
+  "formation-piloter-donnees-ia": "Formation data & tableaux de bord IA à Strasbourg",
   "formation-reseaux-sociaux": "Formation réseaux sociaux à Strasbourg & visio",
   "formation-linkedin": "Formation LinkedIn à Strasbourg & en visio",
   "formation-capcut": "Formation CapCut à Strasbourg & en visio",
